@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Food App</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+body{
+    margin:0;
+    font-family:Poppins,sans-serif;
+    background:#f4f4f4
+}
+.header{
+    background:#fc8019;
+    color:#fff;
+    padding:20px 40px;
+    font-size:24px;
+    font-weight:600
+}
+.container{
+    max-width:1200px;
+    margin:30px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+    gap:25px
+}
+.card{
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s
+}
+.card:hover{
+    transform:translateY(-8px)
+}
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover
+}
+.card-body{
+    padding:16px
+}
+.title{
+    font-size:18px;
+    font-weight:600;
+    margin-bottom:6px
+}
+.desc{
+    font-size:13px;
+    color:#666;
+    margin-bottom:10px
+}
+.meta{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:12px
+}
+.rating{
+    background:#48c479;
+    color:#fff;
+    padding:4px 8px;
+    border-radius:6px;
+    font-size:13px
+}
+.price{
+    font-weight:600
+}
+.btn{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#fc8019;
+    color:#fff;
+    font-size:14px;
+    font-weight:500;
+    cursor:pointer
+}
+.btn:hover{
+    background:#e86c00
+}
+.footer{
+    text-align:center;
+    padding:20px;
+    color:#777;
+    font-size:14px
+}
+</style>
+</head>
+<body>
+
+<div class="header">Food Delivery</div>
+
+<div class="container">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1606756790138-261d2b21cd75">
+        <div class="card-body">
+            <div class="title">Veg Burger</div>
+            <div class="desc">Fresh bun with crispy patty and veggies</div>
+            <div class="meta">
+                <div class="rating">4.4 ★</div>
+                <div class="price">₹129</div>
+            </div>
+            <button class="btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1598515214211-89d3c73ae83b">
+        <div class="card-body">
+            <div class="title">Paneer Pizza</div>
+            <div class="desc">Cheesy pizza topped with paneer cubes</div>
+            <div class="meta">
+                <div class="rating">4.6 ★</div>
+                <div class="price">₹299</div>
+            </div>
+            <button class="btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398">
+        <div class="card-body">
+            <div class="title">Chicken Biryani</div>
+            <div class="desc">Aromatic rice with spicy chicken</div>
+            <div class="meta">
+                <div class="rating">4.7 ★</div>
+                <div class="price">₹249</div>
+            </div>
+            <button class="btn">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+        <div class="card-body">
+            <div class="title">Healthy Salad</div>
+            <div class="desc">Fresh veggies with light dressing</div>
+            <div class="meta">
+                <div class="rating">4.3 ★</div>
+                <div class="price">₹179</div>
+            </div>
+            <button class="btn">Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+<div class="footer">Fast delivery • Best restaurants • Trusted taste</div>
+
+</body>
+</html>
